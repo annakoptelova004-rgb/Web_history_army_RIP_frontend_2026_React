@@ -1,8 +1,7 @@
-
 import type { MilitaryBranchApi } from '../types/military_branch_api'
 import type { MilitaryBranch } from '../types/military_branch'
 
-const MEDIA_URL = 'http://localhost:9000/media'
+const MEDIA_URL = '/media'
 
 export function mapMilitaryBranchApi(
   item: MilitaryBranchApi,
@@ -29,8 +28,9 @@ export function mapMilitaryBranchApi(
     video: item.video
       ? `${MEDIA_URL}/${item.video}`
       : '',
-      creatorId: item.creator_id,
-      isCreator: item.is_creator,
-      liked: item.liked,
+
+    creatorId: item.creator_id,
+    isCreator: item.is_creator,
+    liked: item.liked,
   }
 }

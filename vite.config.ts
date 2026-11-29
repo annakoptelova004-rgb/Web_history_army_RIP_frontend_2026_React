@@ -72,11 +72,15 @@ export default defineConfig(({ mode }) => {
       },
 
       proxy: {
-        '/api': {
-          target: env.VITE_API_TARGET || 'http://localhost:8081',
-          changeOrigin: true,
-        },
-      },
+  '/api': {
+    target: env.VITE_API_TARGET || 'http://localhost:8081',
+    changeOrigin: true,
+  },
+  '/media': {
+    target: 'http://127.0.0.1:9000',
+    changeOrigin: true,
+  },
+},
     },
   }
 })

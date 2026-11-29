@@ -19,7 +19,7 @@ function MilitaryBranchCard({
         to={`/feed/${branch.id}`}
       >
         <Card.Img
-          src={branch.image || '/defaults/default_army.png'}
+          src={branch.image || `${import.meta.env.BASE_URL}defaults/default_army.png`}
           alt={branch.name}
         />
 
@@ -28,7 +28,7 @@ function MilitaryBranchCard({
 
           <span className="likes">
             <img
-              src="/military_branch_media/military_branch_like.svg"
+             src={`${import.meta.env.BASE_URL}military_branch_media/military_branch_like.svg`}
               alt="Лайк"
             />
             <span>0</span>

@@ -834,3 +834,12 @@ h1 {
         padding-top: 45px;
     }
 }
+/* ЛР7. Недоступные функции в mock-режиме */
+
+.bottom-nav .nav-disabled {
+    color: #777;
+    font: inherit;
+    font-size: clamp(14px, 2vw, 18px);
+    cursor: default;
+    opacity: 0.6;
+}

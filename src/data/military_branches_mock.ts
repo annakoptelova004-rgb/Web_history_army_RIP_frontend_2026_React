@@ -1,5 +1,6 @@
-
 import type { MilitaryBranch } from '../types/military_branch'
+
+const mediaPath = `${import.meta.env.BASE_URL}mock_media/`
 
 export const militaryBranches: MilitaryBranch[] = [
   {
@@ -13,8 +14,8 @@ export const militaryBranches: MilitaryBranch[] = [
     speedForest: 20,
     speedRiver: 8,
     food: 2,
-    image: 'http://localhost:9000/media/army.png',
-    video: 'http://localhost:9000/media/army_video.mp4',
+    image: `${mediaPath}army.png`,
+    video: `${mediaPath}army_video.mp4`,
   },
   {
     id: 2,
@@ -27,8 +28,8 @@ export const militaryBranches: MilitaryBranch[] = [
     speedForest: 30,
     speedRiver: 12,
     food: 3,
-    image: 'http://localhost:9000/media/army_cavalery.png',
-    video: 'http://localhost:9000/media/army_cavalery.mp4',
+    image: `${mediaPath}army_cavalery.png`,
+    video: `${mediaPath}army_cavalery.mp4`,
   },
   {
     id: 3,
@@ -41,8 +42,8 @@ export const militaryBranches: MilitaryBranch[] = [
     speedForest: 12,
     speedRiver: 5,
     food: 5,
-    image: 'http://localhost:9000/media/army_oboz.png',
-    video: 'http://localhost:9000/media/army_oboz.mp4',
+    image: `${mediaPath}army_oboz.png`,
+    video: `${mediaPath}army_oboz.mp4`,
   },
   {
     id: 4,
@@ -55,7 +56,7 @@ export const militaryBranches: MilitaryBranch[] = [
     speedForest: 6,
     speedRiver: 2,
     food: 4,
-    image: 'http://localhost:9000/media/army_artileri.png',
-    video: 'http://localhost:9000/media/army_artilery.mp4',
+    image: `${mediaPath}army_artileri.png`,
+    video: `${mediaPath}army_artilery.mp4`,
   },
 ]

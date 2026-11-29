@@ -13,6 +13,12 @@ export const fetchMilitaryBranches = createAsyncThunk<
 >(
   'militaryBranches/fetchMilitaryBranches',
   async (speed, { rejectWithValue, getState }) => {
+        // ЛР7. Режим GitHub Pages
+    if (import.meta.env.VITE_MOCK_MODE === 'true') {
+      return militaryBranches.filter(
+        (branch) => speed === undefined || branch.speedPlain >= speed
+      )
+    }
   try {
     const state = getState() as {
       militaryBranchUser: {

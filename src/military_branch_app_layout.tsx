@@ -39,7 +39,7 @@ const isAuthenticated = useAppSelector(
   )
 
  useEffect(() => {
-  dispatch(fetchMilitaryBranches())
+  dispatch(fetchMilitaryBranches(undefined))
 }, [dispatch, isAuthenticated])
 
   const updateBranches: Dispatch<SetStateAction<MilitaryBranch[]>> = (

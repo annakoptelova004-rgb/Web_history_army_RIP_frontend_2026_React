@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Web_history_army_RIP_frontend_2026_React/sw.js', { scope: '/Web_history_army_RIP_frontend_2026_React/' })})}
